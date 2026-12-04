@@ -11,10 +11,10 @@ Publish every payload before its catalog. Pin delivery URLs to a complete commit
 when serving a release. Keep older payloads while existing clients need them.
 Decryption keys and private deployment settings are deliberately excluded.
 
-The current game loader requires browser-readable HTTP 206 byte ranges,
-`Content-Range`, and CORS. GitHub raw URLs must pass these checks before they can
-replace the current asset origin; a repository upload alone does not switch live
-delivery. GitHub Pages' 1 GB published-site limit does not fit this library.
+Gcore provides browser-readable HTTP 206 byte ranges, `Content-Range`, and CORS.
+With API fallback configured, the loader can also verify whole content-addressed
+parts up to 4 MiB before slicing them. A repository upload alone does not switch
+live delivery. GitHub Pages' 1 GB published-site limit does not fit this library.
 
 Initial import is pushed in separate payload batches below GitHub's 2 GB per-push
 limit, followed by the catalogs once all payloads are present.
