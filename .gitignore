@@ -1,0 +1,9 @@
+# Private packing/deployment material and transport archives do not belong here.
+.private/
+.cache/
+.env
+.env.*
+*.key
+*.tar
+*.tar.gz
+*.zip

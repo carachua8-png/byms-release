@@ -1,0 +1,3 @@
+# Preserve encrypted asset bytes and avoid expensive, ineffective delta searches.
+*.bmpk binary -delta -filter
+*.bmc binary -delta -filter
