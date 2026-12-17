@@ -1,10 +1,10 @@
 # byms-release
 
 Encrypted BeyondMS web-game assets. Complete active library: approximately 6.94 GB,
-with 66,798 BMPK files no larger than 4 MiB and two encrypted catalog files.
+with 66,869 BMPK files no larger than 4 MiB and retained versioned catalogs.
 
 Current asset build:
-`93e900c4b65534674fcc6b29f468810d36d7e57c49a6ed458317067cabd88d78`.
+`90a403d2c7b600f83b056f4b5f0bba64907e3e5c0ccad02dbcc6745c7415563e`.
 
 Use the versioned `catalog.<build>.bmc` and retain the relative hashed filenames.
 Publish every payload before its catalog. Pin delivery URLs to a complete commit
